@@ -1,0 +1,19 @@
+apiVersion : apps/v1
+kind: Deployment
+metadata:
+  name: anandpanchananamthird 
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: anandpanchananamthird
+  template:
+    metadata:
+      labels:
+        app: anandpanchananamthird 
+    spec:
+      containers:
+        - name: anandpanchananamthird 
+          image: anandacr01.azurecr.io/anandpanchananamthird
+          ports:
+          - containerPort: 8080
